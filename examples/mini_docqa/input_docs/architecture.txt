@@ -1,0 +1,3 @@
+Components:
+- FastAPI app with two routes: /health and /qa
+- pytest + httpx TestClient for API tests

@@ -1,0 +1,16 @@
+# DeepCodeResearch-MS — default runtime config
+runtime:
+  max_repair_iterations: 3
+  context_budget_chars: 12000
+
+llm:
+  provider: fake  # fake | openai | ms_agent
+  model: dummy
+  api_base_env: OPENAI_API_BASE
+  api_key_env: OPENAI_API_KEY
+
+memory:
+  sqlite_path: "~/.deepcoderesearch/state.sqlite"
+
+hooks:
+  enabled: true

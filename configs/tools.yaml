@@ -1,0 +1,24 @@
+# Tool registry defaults (names must match ToolRegistry registrations)
+filesystem:
+  enabled: true
+  permission_level: write
+shell:
+  enabled: true
+  permission_level: execute
+  allowlist_commands:
+    - pytest
+    - ruff
+    - python
+web_search:
+  enabled: true
+  permission_level: network
+git:
+  enabled: false
+  permission_level: execute
+mcp:
+  enabled: true
+  servers: []
+  # Example ModelScope MCP (document in README; no secrets here):
+  # - name: modelscope
+  #   transport: http
+  #   url: https://your-mcp-endpoint
